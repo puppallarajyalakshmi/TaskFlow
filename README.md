@@ -38,7 +38,6 @@ TaskFlow is a full-stack task management application built using the MERN stack.
 
 ## Project Structure
 
-```text
 TaskFlow/
 ├── backend/
 │   ├── models/
@@ -55,9 +54,10 @@ TaskFlow/
 │   ├── src/
 │   │   └── App.jsx
 │   └── package.json
+├── screenshots/
+│   └── taskflow-dashboard.png
 ├── .gitignore
 └── README.md
-```
 
 ## Getting Started
 
